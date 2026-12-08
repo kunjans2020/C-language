@@ -2,6 +2,8 @@
 
 void main()
 {
+	// develop a program to find the sum of number's frist and last digits.
+	
 	int num;
 	int frist;
 	int last;
