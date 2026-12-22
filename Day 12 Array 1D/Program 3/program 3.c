@@ -9,19 +9,15 @@ void main()
 	
 	int a[n];
 	int i;
-	int sum = 0;
-	int avg = sum + a[n];
+	float sum = 0;
+
 	
 	for(i=0 ; i<n ; i++)
 	{
 		printf("Enter value: ");
 		scanf("%d",&a[i]);
+		sum = sum + a[i];
 	}
 	
-	for(i=0 ; i<n ; i++)
-	{
-		sum = sum + a[i];
-		avg = sum / a[i];
-		printf("%d",avg);
-	}
+	printf("Avg of array = %f",sum/n);
 }

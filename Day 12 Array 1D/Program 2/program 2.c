@@ -15,11 +15,8 @@ void main()
 	{
 		printf("Enter value : ");
 		scanf("%d",&a[i]);
+		sum = sum + a[i];
 	}
 	
-	for(i=0 ; i<n ; i++)
-	{
-		sum = sum + a[i];
-		printf("%d",sum);
-	}
+	printf("Sum of array = %d",sum);
 }
